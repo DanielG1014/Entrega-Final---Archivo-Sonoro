@@ -1,0 +1,317 @@
+/* Inicialización y Estilos Globales */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0b001a 0%, #120a2a 50%, #050110 100%);
+  color: #e0d7ff;
+  line-height: 1.6;
+}
+
+/* Encabezado de la página */
+header {
+  background: linear-gradient(180deg, #1f0d3d 0%, #0b001a 100%);
+  color: #ffffff;
+  padding: 2.5rem 1rem;
+  text-align: center;
+  border-bottom: 2px solid #5d2ab8;
+}
+
+.subtitulo-portal {
+  font-size: 0.85rem;
+  letter-spacing: 4px;
+  color: #00ffff;
+  font-weight: bold;
+  text-shadow: 0 0 10px #00ffff;
+  margin-bottom: 0.5rem;
+}
+
+header h1 {
+  margin-bottom: 0.5rem;
+  font-size: 2.8rem;
+  background: linear-gradient(45deg, #ffffff, #b993ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.tagline-galeria {
+  font-size: 1rem;
+  color: #a394cc;
+}
+
+/* Menú de Botones / Pestañas */
+.menu-galeria {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 20px;
+  background: rgb(11, 0, 26, 0.5);
+  border-bottom: 1px solid rgb(138, 43, 226, 0.2);
+}
+
+.btn-nav {
+  color: #e0d7ff;
+  font-weight: 600;
+  padding: 8px 18px;
+  border-radius: 20px;
+  background: rgb(255, 255, 255, 0.05);
+  border: 1px solid rgb(255, 255, 255, 0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-nav:hover {
+  background: linear-gradient(45deg, #00ffff, #8a2be2);
+  color: #ffffff;
+  box-shadow: 0 0 15px #00ffff;
+  transform: translateY(-2px);
+}
+
+/* Mostrar y ocultar secciones al hacer clic */
+.playlist-container {
+  display: none;
+}
+
+#tab-home:checked ~ main #content-home,
+#tab-u:checked ~ main #content-u,
+#tab-tec:checked ~ main #content-tec,
+#tab-ciu:checked ~ main #content-ciu,
+#tab-cue:checked ~ main #content-cue,
+#tab-vid:checked ~ main #content-vid,
+#tab-tabla:checked ~ main #content-tabla {
+  display: flex;
+}
+
+#tab-home:checked ~ .menu-galeria .btn-nav[for="tab-home"],
+#tab-u:checked ~ .menu-galeria .btn-nav[for="tab-u"],
+#tab-tec:checked ~ .menu-galeria .btn-nav[for="tab-tec"],
+#tab-ciu:checked ~ .menu-galeria .btn-nav[for="tab-ciu"],
+#tab-cue:checked ~ .menu-galeria .btn-nav[for="tab-cue"],
+#tab-vid:checked ~ .menu-galeria .btn-nav[for="tab-vid"],
+#tab-tabla:checked ~ .menu-galeria .btn-nav[for="tab-tabla"] {
+  background: #8a2be2;
+  color: #ffffff;
+  border-color: #00ffff;
+  box-shadow: 0 0 10px rgb(0, 255, 255, 0.5);
+}
+
+/* Tarjetas de la Portada */
+.grid-playlists {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.tarjeta-playlist {
+  background: linear-gradient(145deg, #160c28 0%, #0d051a 100%);
+  border: 1px solid rgba(138, 43, 226, 0.2);
+  border-radius: 12px;
+  padding: 16px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.tarjeta-playlist:hover {
+  transform: translateY(-5px);
+  border-color: #00ffff;
+  box-shadow: 0 10px 20px rgb(0, 255, 255, 0.15);
+}
+
+/* Base de las portadas */
+.portada {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+/* === GRADIENTES ÚNICOS PARA CADA PORTADA === */
+.u-portada {
+  background: radial-gradient(circle, #00ffff 0%, #2b57e2 50%, #0b001a 100%);
+}
+
+.tec-portada {
+  background: radial-gradient(circle, #00ff87 0%, #60efe0 45%, #0d4b3b 100%);
+}
+
+.ciu-portada {
+  background: radial-gradient(circle, #ff007f 0%, #aa00ff 50%, #20003b 100%);
+}
+
+.cue-portada {
+  background: radial-gradient(circle, #ffaa00 0%, #ff3700 55%, #3a0000 100%);
+}
+
+.tarjeta-playlist h3 {
+  color: #ffffff;
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.tarjeta-playlist p {
+  color: #a394cc;
+  font-size: 0.85rem;
+}
+
+/* Contenedor Principal de Contenido */
+main {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.playlist-container {
+  background: rgb(20, 10, 35, 0.7);
+  border: 1px solid rgb(138, 43, 226, 0.2);
+  border-radius: 16px;
+  padding: 30px;
+  margin-bottom: 40px;
+  box-shadow: 0 10px 30px rgb(0, 0, 0, 0.5);
+  flex-direction: column;
+  gap: 25px;
+}
+
+.header-sala {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-bottom: 2px solid #8a2be2;
+  padding-bottom: 15px;
+}
+
+.btn-atras {
+  color: #00ffff;
+  font-size: 0.9rem;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.btn-atras:hover {
+  text-decoration: underline;
+}
+
+.playlist-container h2 {
+  color: #00ffff;
+  font-size: 1.8rem;
+  text-shadow: 0 0 8px rgb(0, 255, 255, 0.4);
+}
+
+/* Tarjetas internas de audios */
+article {
+  background: linear-gradient(145deg, #0d051a 0%, #110722 100%);
+  border: 1px solid rgb(138, 43, 226, 0.3);
+  border-radius: 12px;
+  padding: 25px;
+}
+
+article h3 {
+  color: #b993ff;
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+}
+
+audio, video {
+  width: 100%;
+  margin: 15px 0;
+  border-radius: 8px;
+  background: #0d051a;
+}
+
+.descripcion-video {
+  font-size: 0.95rem;
+  color: #b993ff;
+  margin-bottom: 5px;
+}
+
+/* Secciones de imágenes y textos paralelos */
+figure {
+  margin-top: 15px;
+}
+
+figcaption {
+  font-size: 0.95rem;
+  color: #00ffff;
+  margin-bottom: 15px;
+  font-weight: 500;
+}
+
+.contenedor-imagen {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 25px;
+  align-items: center;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid rgb(138, 43, 226, 0.4);
+}
+
+.descripcion-lado {
+  flex: 1;
+  min-width: 250px;
+  font-size: 0.98rem;
+  color: #e0d7ff;
+  line-height: 1.6;
+  padding: 15px;
+  background: rgb(255, 255, 255, 0.02);
+  border-left: 3px solid #ff007f;
+  border-radius: 0 8px 8px 0;
+}
+
+/* Tablas */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #0d051a;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgb(138, 43, 226, 0.3);
+}
+
+th, td {
+  padding: 14px 18px;
+  text-align: left;
+}
+
+th {
+  background: linear-gradient(90deg, #8a2be2 0%, #4a00e0 100%);
+  color: #ffffff;
+}
+
+tr:nth-child(even) {
+  background-color: rgb(255, 255, 255, 0.02);
+}
+
+/* Notas finales y Pie de página */
+aside {
+  background: linear-gradient(135deg, #2c0c54 0%, #4d0a66 100%);
+  border: 1px solid #ff007f;
+  color: #ffd6fa;
+  padding: 25px;
+  border-radius: 16px;
+  margin-bottom: 40px;
+}
+
+aside h3 {
+  color: #ff007f;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #6a5799;
+  background: #06020c;
+  border-top: 1px solid rgb(138, 43, 226, 0.2);
+}

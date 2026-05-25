@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galería de Sonidos e Imágenes - Daniel</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <p class="subtitulo-portal">GALERÍA INTERACTIVA</p>
+    <h1>Galería de Experiencias</h1>
+    <p class="tagline-galeria">Elige una categoría abajo para ver y escuchar los contenidos.</p>
+  </header>
+
+  <input type="radio" name="playlist-control" id="tab-home" checked hidden>
+  <input type="radio" name="playlist-control" id="tab-u" hidden>
+  <input type="radio" name="playlist-control" id="tab-tec" hidden>
+  <input type="radio" name="playlist-control" id="tab-ciu" hidden>
+  <input type="radio" name="playlist-control" id="tab-cue" hidden>
+  <input type="radio" name="playlist-control" id="tab-vid" hidden>
+  <input type="radio" name="playlist-control" id="tab-tabla" hidden>
+
+  <nav class="menu-galeria">
+    <label for="tab-home" class="btn-nav">Inicio</label>
+    <label for="tab-u" class="btn-nav">Universidad</label>
+    <label for="tab-tec" class="btn-nav">Tecnología</label>
+    <label for="tab-ciu" class="btn-nav">Ciudad</label>
+    <label for="tab-cue" class="btn-nav">Cuerpo</label>
+    <label for="tab-vid" class="btn-nav">Videos</label>
+    <label for="tab-tabla" class="btn-nav">Resumen</label>
+  </nav>
+
+  <main>
+    
+    <section class="playlist-container" id="content-home">
+      <h2>Explorar las Categorías</h2>
+      <div class="grid-playlists">
+        <label for="tab-u" class="tarjeta-playlist">
+          <div class="portada u-portada"></div>
+          <h3>Universidad</h3>
+          <p>3 contenidos • Abrir sección</p>
+        </label>
+
+        <label for="tab-tec" class="tarjeta-playlist">
+          <div class="portada tec-portada"></div>
+          <h3>Tecnología</h3>
+          <p>3 contenidos • Abrir sección</p>
+        </label>
+
+        <label for="tab-ciu" class="tarjeta-playlist">
+          <div class="portada ciu-portada"></div>
+          <h3>Ciudad</h3>
+          <p>3 contenidos • Abrir sección</p>
+        </label>
+
+        <label for="tab-cue" class="tarjeta-playlist">
+          <div class="portada cue-portada"></div>
+          <h3>Cuerpo</h3>
+          <p>3 contenidos • Abrir sección</p>
+        </label>
+      </div>
+    </section>
+
+    <section class="playlist-container" id="content-u">
+      <div class="header-sala">
+        <label for="tab-home" class="btn-atras">← Volver al inicio</label>
+        <h2>Universidad</h2>
+      </div>
+      <article>
+        <h3>Amigos</h3>
+        <audio controls src="media/13-03-2026 10.52.m4a"></audio>
+        <figure>
+          <figcaption>Lo que se escucha: Un grupo de amigos riéndose en la universidad.</figcaption>
+          <div class="contenedor-imagen">
+            <img src="media/IMG_20260401_155846.jpg" width="300" alt="Amigos en la U">
+            <p class="descripcion-lado">Dibujo hecho a mano con lápiz y colores. Representa de forma abstracta las risas, el desorden y las voces de los amigos hablando todos al mismo tiempo en el campus.</p>
+          </div>
+        </figure>
+      </article>
+      <article>
+        <h3>Voleyball</h3>
+        <audio controls src="media/13-03-2026 15.07.m4a"></audio>
+        <figure>
+          <figcaption>Lo que se escucha: Unos chicos jugando voleyball y gente hablando alrededor.</figcaption>
+          <div class="contenedor-imagen">
+            <img src="media/IMG_20260401_160146.jpg" width="300" alt="Cancha voley">
+            <p class="descripcion-lado">Dibujo que muestra el movimiento en la cancha. Las líneas reflejan los golpes al balón, los saques y los gritos de los jugadores durante el partido.</p>
+          </div>
+        </figure>
+      </article>
+      <article>
+        <h3>Clase</h3>
+        <audio controls src="media/13-03-2026 09.39.m4a"></audio>
+        <figure>
+          <figcaption>Lo que se escucha: Un profesor dictando una clase.</figcaption>
+          <div class="contenedor-imagen">
+            <img src="media/IMG_20260401_160403.jpg" width="300" alt="Aula">
+            <p class="descripcion-lado">Imagen que representa el ambiente del salón. Los trazos muestran la atención de los estudiantes y la voz del profesor explicándoles el tema.</p>
+          </div>
+        </figure>
+      </article>
+    </section>
+
+    <section class="playlist-container" id="content-tec">
+      <div class="header-sala">
+        <label for="tab-home" class="btn-atras">← Volver al inicio</label>
+        <h2>Tecnología</h2>
+      </div>
+      <article>
+        <h3>Consola PS4</h3>
+        <audio controls src="media/17-03-2026 17.14.m4a"></audio>
+        <figure>
+          <figcaption>Lo que se escucha: Una consola de PlayStation 4 cuando se enciende.</figcaption>
+          <div class="contenedor-imagen">
+            <img src="media/IMG_20260401_160556.jpg" width="300" alt="PS4">
+            <p class="descripcion-lado">Esquema visual que imita el sonido de encendido de la consola, el ruido del ventilador al arrancar y la luz que prende en el aparato.</p>
+          </div>
+        </figure>
+      </article>
+      <article>
+        <h3>Teclado</h3>
+        <audio controls src="media/17-03-2026 17.42.m4a"></audio>
+        <figure>
+          <figcaption>Lo que se escucha: El sonido de las teclas en un computador.</figcaption>
+          <div class="contenedor-imagen">
+            <img src="media/IMG_20260401_160806.jpg" width="300" alt="Teclado">
+            <p class="descripcion-lado">Trazos rápidos seguidos que representan el ritmo de alguien escribiendo rápido en el computador y el sonido de los botones al hundirse.</p>
+          </div>
+        </figure>
+      </article>
+      <article>
+        <h3>Audífonos Huawei</h3>
+        <audio controls src="media/17-03-2026 17.51.m4a"></audio>
+        <figure>
+          <figcaption>Lo que se escucha: El pitido de los audífonos cuando los buscas desde el celular.</figcaption>
+          <div class="contenedor-imagen">
+            <img src="media/IMG_20260401_161001.jpg" width="300" alt="Audífonos">
+            <p class="descripcion-lado">Dibujo abstracto que muestra la señal de conexión de los audífonos inalámbricos sonando para que los puedas encontrar en el cuarto.</p>
+          </div>
+        </figure>
+      </article>
+    </section>
+
+    <section class="playlist-container" id="content-ciu">
+      <div class="header-sala">
+        <label for="tab-home" class="btn-atras">← Volver al inicio</label>
+        <h2>Ciudad</h2>
+      </div>
+      <article>
+        <h3>Tráfico</h3>
+        <audio controls src="media/17-03-2026 18.07.m4a"></audio>
+        <figure>
+          <figcaption>Lo que se escucha: El tráfico pesado de Bogotá.</figcaption>
+          <div class="contenedor-imagen">
+            <img src="media/IMG_20260401_161144.jpg" width="300" alt="Tráfico">
+            <p class="descripcion-lado">Líneas muy juntas y desordenadas que muestran el caos de la calle, los motores de los carros, las frenadas y el ruido de las avenidas.</p>
+          </div>
+        </figure>
+      </article>
+      <article>
+        <h3>Ambiente Bogotá</h3>
+        <audio controls src="media/17-03-2026 17.18.m4a"></audio>
+        <figure>
+          <figcaption>Lo que se escucha: El ruido normal del ambiente en Bogotá.</figcaption>
+          <div class="contenedor-imagen">
+            <img src="media/IMG_20260401_161346.jpg" width="300" alt="Ambiente">
+            <p class="descripcion-lado">Imagen sencilla que combina el murmullo de la gente caminando por la calle, los pasos y los ruidos de fondo de la ciudad.</p>
+          </div>
+        </figure>
+      </article>
+      <article>
+        <h3>Lluvia Fuerte</h3>
+        <audio controls src="media/17-03-2026 17.23.m4a"></audio>
+        <figure>
+          <figcaption>Lo que se escucha: Un aguacero fuerte en Bogotá.</figcaption>
+          <div class="contenedor-imagen">
+            <img src="media/IMG_20260401_161503.jpg" width="300" alt="Lluvia">
+            <p class="descripcion-lado">Trazos rectos hacia abajo que representan las gotas de agua cayendo duro sobre el suelo, los techos y el ruido de la tormenta.</p>
+          </div>
+        </figure>
+      </article>
+    </section>
+
+    <section class="playlist-container" id="content-cue">
+      <div class="header-sala">
+        <label for="tab-home" class="btn-atras">← Volver al inicio</label>
+        <h2>Cuerpo</h2>
+      </div>
+      <article>
+        <h3>Latido Corazón</h3>
+        <audio controls src="media/17-03-2026 17.38.m4a"></audio>
+        <figure>
+          <figcaption>Lo que se escucha: Los latidos del corazón.</figcaption>
+          <div class="contenedor-imagen">
+            <img src="media/IMG_20260401_161629.jpg" width="300" alt="Corazón">
+            <p class="descripcion-lado">Círculos que van uno dentro de otro para marcar el ritmo seguido e interno del corazón grabado en el audio.</p>
+          </div>
+        </figure>
+      </article>
+      <article>
+        <h3>Tos</h3>
+        <audio controls src="media/17-03-2026 18.09.m4a"></audio>
+        <figure>
+          <figcaption>Lo que se escucha: Una persona tosiendo.</figcaption>
+          <div class="contenedor-imagen">
+            <img src="media/IMG_20260401_161746.jpg" width="300" alt="Tos">
+            <p class="descripcion-lado">Líneas partidas y duras que representan el golpe seco y repentino de la tos cuando interrumpe el silencio del cuarto.</p>
+          </div>
+        </figure>
+      </article>
+      <article>
+        <h3>Respiración</h3>
+        <audio controls src="media/17-03-2026 18.11.m4a"></audio>
+        <figure>
+          <figcaption>Lo que se escucha: Una persona respirando con calma.</figcaption>
+          <div class="contenedor-imagen">
+            <img src="media/IMG_20260401_162107.jpg" width="300" alt="Respiración">
+            <p class="descripcion-lado">Ondas suaves que muestran el aire entrando y saliendo despacio, dando una sensación de tranquilidad y descanso.</p>
+          </div>
+        </figure>
+      </article>
+    </section>
+
+    <section class="playlist-container" id="content-vid">
+      <div class="header-sala">
+        <label for="tab-home" class="btn-atras">← Volver al inicio</label>
+        <h2>Videos</h2>
+      </div>
+      <article>
+        <h3>Recorrido</h3>
+        <p class="descripcion-video">Muestra los desplazamientos realizados desde un parque hasta una recepción de conjunto.</p>
+        <video controls width="200" src="media/VID_20260317_164114.mp4"></video>
+      </article>
+      <article>
+        <h3>Gesto</h3>
+        <p class="descripcion-video">Muestra el movimiento que hace la señora con la mano para avisarle al bus que pare.</p>
+        <video controls width="200" src="media/VID_20260318_060929.mp4"></video>
+      </article>
+    </section>
+
+ <section class="playlist-container" id="content-tabla">
+      <div class="header-sala">
+        <label for="tab-home" class="btn-atras">← Volver al inicio</label>
+        <h2>Lista de Sonidos Registrados</h2>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Nombre del sonido</th>
+            <th>Lugar</th>
+            <th>Fecha</th>
+            <th>Duración aprox.</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Grupo de amigos</td><td>U. El Bosque</td><td>13/03/2026</td><td>10 s</td></tr>
+          <tr><td>Juego Volleyball</td><td>U. El Bosque</td><td>13/03/2026</td><td>10 s</td></tr>
+          <tr><td>Clase</td><td>U. El Bosque</td><td>13/03/2026</td><td>15 s</td></tr>
+          <tr><td>Consola PS4</td><td>Casa</td><td>17/03/2026</td><td>20s</td></tr>
+          <tr><td>Teclado</td><td>Estudio</td><td>17/03/2026</td><td>16 s</td></tr>
+          <tr><td>Audífonos Huawei</td><td>Casa</td><td>17/03/2026</td><td>15 s</td></tr>
+          <tr><td>Tráfico Bogotá</td><td>Calle</td><td>17/03/2026</td><td>12 s</td></tr>
+          <tr><td>Ambiente Bogotá</td><td>Exterior</td><td>17/03/2026</td><td>10 s</td></tr>
+          <tr><td>Lluvia Dura</td><td>Exterior</td><td>17/03/2026</td><td>10 s</td></tr>
+          <tr><td>Latido Corazón</td><td>Cuerpo</td><td>17/03/2026</td><td>10 s</td></tr>
+          <tr><td>Persona Tosiendo</td><td>Cuerpo</td><td>17/03/2026</td><td>11 s</td></tr>
+          <tr><td>Respiración</td><td>Cuerpo</td><td>17/03/2026</td><td>14 s</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <aside>
+      <h3>Notas sobre el proyecto</h3>
+      <p>Esta página junta sonidos cotidianos con dibujos para mostrar cómo podemos representar lo que escuchamos a través de imágenes visuales.</p>
+    </aside>
+
+  </main>
+</body>
+</html>
